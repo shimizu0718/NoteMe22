@@ -1,0 +1,86 @@
+.account-section { margin-bottom: 65px; }
+.account-head { margin-bottom: 22px; }
+.account-head .section-title { margin: 8px 0; }
+
+.account-card {
+    padding: 28px 30px;
+    background: linear-gradient(145deg, #40334f, #352b46);
+    border: 1px solid #665477;
+    border-radius: 18px;
+    box-shadow: 0 10px 25px #17102025;
+}
+
+.account-top {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding-bottom: 20px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #594a6b;
+}
+
+.account-avatar {
+    flex: none;
+    width: 54px;
+    height: 54px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: linear-gradient(120deg, #b99add, #e9b7d0);
+    color: #342642;
+    font: 800 22px Manrope, sans-serif;
+}
+
+.account-top strong {
+    display: block;
+    color: #fff3e8;
+    font: 800 18px Manrope, sans-serif;
+    overflow-wrap: anywhere;
+}
+
+.account-top .handle { color: var(--muted); font-size: 13px; }
+
+.account-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 4px 22px;
+}
+
+.account-grid .full { grid-column: 1 / -1; }
+.account-grid label { margin: 10px 0 0; }
+.account-grid input,
+.account-grid textarea { margin-top: 7px; font-size: 13px; }
+
+.account-grid input[readonly] {
+    background: #ffffff14;
+    border-color: #665477;
+    color: #d9cce5;
+    cursor: not-allowed;
+}
+
+.account-grid .invalid {
+    border-color: #ff8fae;
+    box-shadow: 0 0 0 3px #ff8fae30;
+}
+
+.acc-msg { min-height: 1.2em; margin: 16px 0 0; font-size: 13px; line-height: 1.5; }
+.acc-msg.error { color: #ffb4c6; }
+.acc-msg.success { color: var(--mint); }
+
+.account-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 14px; }
+.account-actions .btn:disabled { opacity: .6; cursor: wait; transform: none; }
+
+.acc-loading,
+.acc-login-needed { margin: 0; color: var(--muted); font-size: 14px; }
+.acc-login-needed .btn { margin-top: 14px; }
+
+.pw-box { margin-top: 26px; padding-top: 20px; border-top: 1px solid #594a6b; }
+.pw-box > summary { color: var(--yellow); font-size: 14px; font-weight: 800; cursor: pointer; }
+.pw-box[open] > summary { margin-bottom: 8px; }
+.acc-hint { margin-top: 6px; color: var(--muted); font-size: 11px; }
+
+@media (max-width: 640px) {
+    .account-card { padding: 22px 18px; }
+    .account-grid { grid-template-columns: minmax(0, 1fr); }
+    .account-actions .btn { width: 100%; }
+}
