@@ -7,6 +7,7 @@
 
     <link rel="stylesheet" href="features.css">
     <link rel="stylesheet" href="pending-orders.css">
+    <link rel="stylesheet" href="account.css">
 </head>
 <body>
 
@@ -93,6 +94,104 @@
 
         </section>
 
+        <!-- YOUR INFORMATION -->
+        <section class="account-section" id="accountSection">
+
+            <div class="account-head">
+                <span class="eyebrow">YOUR ACCOUNT</span>
+                <h2 class="section-title">Your information</h2>
+                <p class="muted">Edit the details you used when you signed up.</p>
+            </div>
+
+            <div class="account-card">
+                <p class="acc-loading" id="profileLoading">Loading your information…</p>
+
+            <div class="acc-login-needed" id="profileLoginNeeded" hidden>
+                Please log in to view and edit your information.<br>
+                <a href="login.html" class="btn">Log In</a>
+            </div>
+
+            <div id="profileBody" hidden>
+
+            <div class="account-top">
+            
+            <div class="account-avatar" id="profileAvatar">?</div>
+                <div>
+                    <strong id="profileDisplayName">My Account</strong>
+                    <span class="handle" id="profileHandle"></span>
+                </div>
+            </div>
+
+            <form id="profileForm" novalidate>
+                
+            <div class="account-grid">
+                <div>
+                    <label for="pf-name">Name</label>
+                    <input type="text" id="pf-name" autocomplete="name" required>
+                </div>
+
+                <div>
+                    <label for="pf-username">Username</label>
+                    <input type="text" id="pf-username" readonly>
+                </div>
+
+                <div>
+                    <label for="pf-email">Email</label>
+                    <input type="email" id="pf-email" autocomplete="email" required>
+                </div>
+
+                <div>
+                    <label for="pf-age">Age</label>
+                    <input type="number" id="pf-age" min="1" max="120" required>
+                </div>
+
+                <div class="full">
+                    <label for="pf-address">Address</label>
+                    <textarea id="pf-address" rows="2" autocomplete="street-address" required></textarea>
+                </div>
+            </div>
+
+                <p class="acc-msg" id="profileMsg" role="status" aria-live="polite"></p>
+
+                <div class="account-actions">
+                    <button class="btn" type="submit" id="profileSave">Save Changes</button>
+                </div>
+            </form>
+
+            <details class="pw-box">
+                <summary>Change password</summary>
+
+                <form id="passwordForm" novalidate>
+                    <div class="account-grid">
+                        <div class="full">
+                            <label for="pw-current">Current password</label>
+                            <input type="password" id="pw-current" autocomplete="current-password">
+                        </div>
+
+                        <div>
+                            <label for="pw-new">New password</label>
+                            <input type="password" id="pw-new" autocomplete="new-password" minlength="6">
+                            <div class="acc-hint">Must be more than 5 characters.</div>
+                        </div>
+
+                        <div>
+                            <label for="pw-confirm">Confirm new password</label>
+                            <input type="password" id="pw-confirm" autocomplete="new-password">
+                        </div>
+                    </div>
+
+                    <p class="acc-msg" id="passwordMsg" role="status" aria-live="polite"></p>
+
+                    <div class="account-actions">
+                        <button class="btn" type="submit" id="passwordSave">Save Password</button>
+                    </div>
+                </form>
+            </details>
+
+        </div>
+        </div>
+        </section>
+        
         <!-- ORDER TABS -->
         <section class="orders-section">
 
